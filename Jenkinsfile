@@ -31,7 +31,7 @@ pipeline {
 
         stage('Run Docker Container') {
             steps {
-                sh 'docker run -d --name smart-event-container -p 8080:80 smart-event-portal:v1'
+                sh 'docker run -d --name smart-event-container -p 8081:80 smart-event-portal:v1'
             }
         }
     }
