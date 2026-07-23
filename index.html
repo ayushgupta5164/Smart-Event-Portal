@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Event Management Portal</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-calendar-check"></i>
+<span>EventHub</span>
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#events">Events</a></li>
+<li><a href="#booking">Bookings</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="nav-buttons">
+
+<button class="dark-btn" onclick="toggleDarkMode()">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+<button class="admin-btn" onclick="openAdmin()">
+Admin
+</button>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Smart Event Management Portal</h1>
+
+<p>
+Discover exciting events, book tickets instantly,
+manage bookings and enjoy a seamless event experience.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#events" class="btn-primary">
+Explore Events
+</a>
+
+<a href="#about" class="btn-secondary">
+Learn More
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=900" alt="Event">
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat-card">
+<h2 id="totalEvents">0</h2>
+<p>Total Events</p>
+</div>
+
+<div class="stat-card">
+<h2 id="totalBookings">0</h2>
+<p>Bookings</p>
+</div>
+
+<div class="stat-card">
+<h2>24/7</h2>
+<p>Support</p>
+</div>
+
+<div class="stat-card">
+<h2>100%</h2>
+<p>Secure Booking</p>
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2>About Us</h2>
+
+<p>
+Smart Event Management Portal helps users discover,
+book and manage events in one place.
+Whether it's conferences, hackathons, concerts or workshops,
+our platform provides a simple and user-friendly booking experience.
+</p>
+
+</section>
+
+<section class="search-section">
+
+<h2>Find Your Favorite Event</h2>
+
+<input
+type="text"
+id="search"
+placeholder="Search Event..."
+onkeyup="searchEvent()"
+>
+
+</section>
+
+<section id="events">
+
+<h2 class="section-title">
+Upcoming Events
+</h2>
+
+<div id="eventContainer" class="event-container">
+
+    <div class="event-card"></div>
+</section>
+
+<section id="booking" class="booking-section">
+
+<h2 class="section-title">Booking History</h2>
+
+<div id="bookingHistory" class="booking-history">
+
+<p class="empty-booking">
+No bookings available.
+</p>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<h2 class="section-title">
+Why Choose Us
+</h2>
+
+<div class="feature-container">
+
+<div class="feature-card">
+
+<i class="fa-solid fa-ticket"></i>
+
+<h3>Easy Booking</h3>
+
+<p>
+Book tickets in one click without any hassle.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h3>Secure Payment</h3>
+
+<p>
+Your booking details remain completely secure.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<h3>Latest Events</h3>
+
+<p>
+Stay updated with upcoming events around you.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>Community</h3>
+
+<p>
+Meet professionals, students and creators.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="gallery">
+
+<h2 class="section-title">
+Event Gallery
+</h2>
+
+<div class="gallery-container">
+
+<img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600" alt="">
+
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600" alt="">
+
+<img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?w=600" alt="">
+
+<img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=600" alt="">
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">
+Contact Us
+</h2>
+
+<div class="contact-box">
+
+<div>
+
+<h3>Email</h3>
+
+<p>support@eventhub.com</p>
+
+</div>
+
+<div>
+
+<h3>Phone</h3>
+
+<p>+91 9876543210</p>
+
+</div>
+
+<div>
+
+<h3>Address</h3>
+
+<p>Noida, Uttar Pradesh, India</p>
+
+</div>
+
+</div>
+
+</section>
+
+<div id="adminModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeAdmin()">&times;</span>
+
+<h2>Admin Login</h2>
+
+<input
+type="text"
+id="username"
+placeholder="Username">
+
+<input
+type="password"
+id="password"
+placeholder="Password">
+
+<button onclick="login()">
+Login
+</button>
+
+<hr>
+
+<div id="adminDashboard" style="display:none;">
+
+<h2>Add New Event</h2>
+
+<input
+type="text"
+id="eventName"
+placeholder="Event Name">
+
+<input
+type="text"
+id="eventLocation"
+placeholder="Location">
+
+<input
+type="date"
+id="eventDate">
+
+<input
+type="number"
+id="eventPrice"
+placeholder="Ticket Price">
+
+<input
+type="text"
+id="eventImage"
+placeholder="Image URL">
+
+<button onclick="addEventForm()">
+Add Event
+</button>
+
+<h2 style="margin-top:30px;">
+Manage Events
+</h2>
+
+<div id="adminEvents">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<h2>EventHub</h2>
+
+<p>
+Your one-stop platform for discovering, managing and booking amazing events.
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#events">Events</a></li>
+
+<li><a href="#booking">Bookings</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+© 2026 Smart Event Management Portal | Developed by Ayush Gupta
+</p>
+
+</footer>
+
+<button id="topBtn" onclick="scrollToTop()">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
