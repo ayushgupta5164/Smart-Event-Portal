@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: smart-event-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: smart-event
+  template:
+    metadata:
+      labels:
+        app: smart-event
+    spec:
+      containers:
+      - name: smart-event-container
+        image: ayushgupta5164/smart-event-app:v1
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 80

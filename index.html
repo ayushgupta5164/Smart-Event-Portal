@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
 
 <body>
@@ -18,7 +18,7 @@
 <nav class="navbar">
 
 <div class="logo">
-<i class="fa-solid fa-calendar-check"></i>
+📅
 <span>EventHub</span>
 </div>
 
@@ -33,7 +33,7 @@
 <div class="nav-buttons">
 
 <button class="dark-btn" onclick="toggleDarkMode()">
-<i class="fa-solid fa-moon"></i>
+🌙
 </button>
 
 <button class="admin-btn" onclick="openAdmin()">
@@ -73,7 +73,7 @@ Learn More
 
 <div class="hero-image">
 
-<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=900" alt="Event">
+<img src="assets/images/placeholder.svg" alt="Event">
 
 </div>
 
@@ -131,13 +131,14 @@ onkeyup="searchEvent()"
 
 <section id="events">
 
-<h2 class="section-title">
-Upcoming Events
-</h2>
+    <h2 class="section-title">
+        Upcoming Events
+    </h2>
 
-<div id="eventContainer" class="event-container">
+    <div id="eventContainer" class="event-container">
+        <!-- Events will be loaded dynamically -->
+    </div>
 
-    <div class="event-card"></div>
 </section>
 
 <section id="booking" class="booking-section">
@@ -164,7 +165,7 @@ Why Choose Us
 
 <div class="feature-card">
 
-<i class="fa-solid fa-ticket"></i>
+🎟️
 
 <h3>Easy Booking</h3>
 
@@ -176,7 +177,7 @@ Book tickets in one click without any hassle.
 
 <div class="feature-card">
 
-<i class="fa-solid fa-shield-halved"></i>
+🛡️
 
 <h3>Secure Payment</h3>
 
@@ -188,7 +189,7 @@ Your booking details remain completely secure.
 
 <div class="feature-card">
 
-<i class="fa-solid fa-calendar-days"></i>
+🗓️
 
 <h3>Latest Events</h3>
 
@@ -200,7 +201,7 @@ Stay updated with upcoming events around you.
 
 <div class="feature-card">
 
-<i class="fa-solid fa-users"></i>
+👥
 
 <h3>Community</h3>
 
@@ -222,13 +223,13 @@ Event Gallery
 
 <div class="gallery-container">
 
-<img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600" alt="">
+<img src="assets/images/placeholder.svg" alt="">
 
-<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600" alt="">
+<img src="assets/images/placeholder.svg" alt="">
 
-<img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?w=600" alt="">
+<img src="assets/images/placeholder.svg" alt="">
 
-<img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=600" alt="">
+<img src="assets/images/placeholder.svg" alt="">
 
 </div>
 
@@ -380,13 +381,13 @@ Your one-stop platform for discovering, managing and booking amazing events.
 
 <div class="social-icons">
 
-<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#">🔵</a>
 
-<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#">📸</a>
 
-<a href="#"><i class="fab fa-linkedin"></i></a>
+<a href="#">💼</a>
 
-<a href="#"><i class="fab fa-github"></i></a>
+<a href="#">🐙</a>
 
 </div>
 
@@ -404,11 +405,12 @@ Your one-stop platform for discovering, managing and booking amazing events.
 
 <button id="topBtn" onclick="scrollToTop()">
 
-<i class="fa-solid fa-arrow-up"></i>
+⬆️
 
 </button>
-
 <script src="script.js"></script>
+
+
 
 </body>
 
